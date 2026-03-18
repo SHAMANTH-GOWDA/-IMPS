@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Quicksand:wght@400;600;700&display=swap');
+
+@theme {
+  --color-brand-blue: #7DD3FC;
+  --color-brand-yellow: #FDE047;
+  --color-brand-green: #86EFAC;
+  --color-brand-pink: #F9A8D4;
+  --color-brand-red: #FCA5A5;
+  --color-brand-orange: #FDBA74;
+  --color-brand-purple: #C084FC;
+  
+  /* Background gradients */
+  --color-soft-gradient-start: #FFF9F0;
+  --color-soft-gradient-end: #F0F9FF;
+
+  --font-playful: "Outfit", sans-serif;
+  --font-rounded: "Quicksand", sans-serif;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-bounce-slow: bounce-slow 4s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+  @keyframes bounce-slow {
+    0%, 100% { transform: translateY(0) rotate(0); }
+    50% { transform: translateY(-30px) rotate(5deg); }
+  }
+}
+
+/* Premium Background Utilities */
+.bg-dot-pattern {
+  background-image: radial-gradient(rgba(0,0,0,0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+.bg-grid-pattern {
+  background-image: linear-gradient(rgba(0,0,0,0.03) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(0,0,0,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+.bg-soft-gradient-blue {
+  background: linear-gradient(180deg, #F0F9FF 0%, #FFFFFF 100%);
+}
+.bg-soft-gradient-yellow {
+  background: linear-gradient(180deg, #FFFBEB 0%, #FFFFFF 100%);
+}
+.bg-soft-gradient-pink {
+  background: linear-gradient(180deg, #FFF1F2 0%, #FFFFFF 100%);
+}
+
+:root {
+  --font-playful: "Outfit", sans-serif;
+  --font-rounded: "Quicksand", sans-serif;
+  background-color: #FFF9F0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: #fffcf2;
+  color: #333;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+canvas {
+  touch-action: none;
+}
+
+.parallax-layer {
+  transition: transform 0.1s ease-out;
+}
+
+.glass-morphism {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffc2d1;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffb3c1;
+}
